@@ -1,5 +1,5 @@
 {
-  "iri": "f1ff8116-6776-4f60-98b8-f10eb57e4899",
+  "iri": "35ca8ae2-3fe6-491a-9c60-6b5f6b752c64",
   "projectIri": "f1ff8116-6776-4f60-98b8-f10eb57e4899",
   "types": [
     "http://dataspecer.com/resources/local/package"
@@ -9,11 +9,11 @@
     "description": {}
   },
   "metadata": {
-    "creationDate": "2025-11-23T21:40:08.982Z",
-    "modificationDate": "2025-11-23T21:40:21.735Z"
+    "creationDate": "2025-11-23T21:40:52.171Z",
+    "modificationDate": "2025-11-23T21:40:56.571Z"
   },
   "_version": 1,
   "_exportVersion": 2,
-  "_exportedAt": "2025-11-23T21:40:35.901Z",
+  "_exportedAt": "2025-11-23T21:41:30.221Z",
   "_exportedBy": "http://localhost:3100"
 }
